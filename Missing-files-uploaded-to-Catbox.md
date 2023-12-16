@@ -2,3 +2,6 @@
 * [Fancy Pants Adventure 3](https://files.catbox.moe/mh67ql.swf)
 * [Fleeing the Complex](https://files.catbox.moe/kjjksk.swf)
 * [Infiltrating the Airship](https://files.catbox.moe/kk57ss.swf)
+* [Super Mario Crossover](https://files.catbox.moe/iae53l.swf)
+* [Super Smash Flash 2](https://files.catbox.moe/5a1vvq.swf)
+* [Unknown Corrupted File](https://files.catbox.moe/kk84m9.swf)
